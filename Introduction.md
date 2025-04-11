@@ -22,10 +22,14 @@ The node is designed for long-term, unattended operation underground, focusing o
 * Soil NPK Sensor (12V-24V operation).
   
 ### Power Supply
-**Battery:** Uses 3 parallel 18650 Li-ion batteries, totaling 7.8 Ah.   
-**Power Management:** Utilizes a TI BQ25570EVM-based board for energy harvesting management (wireless charging input) and provides regulated 3.3 V power rail, 3.7 V to 4.2 V charging rail, and 13.5 V power rail. The 13.5 V power rail is a boost converter designed around the TI TPS61288 controller.   
-**Wireless Charging Input:** Designed to interface with the prototype Electromotive Wireless Power Transfer (eWPT) system via a 3-phase AC full-bridge rectifier.   
-**Antenna:** LPRS company antenna connected to the Semtech SX1276MB1LAS transceiver on the NUCLEO board.   
+**Battery:** Uses 3 parallel 18650 Li-ion batteries, totaling 7.8 Ah.
+
+**Power Management:** Utilizes a TI BQ25570EVM-based board for energy harvesting management (wireless charging input) and provides regulated 3.3 V power rail, 3.7 V to 4.2 V charging rail, and 13.5 V power rail. The 13.5 V power rail is a boost converter designed around the TI TPS61288 controller.
+
+**Wireless Charging Input:** Designed to interface with the prototype Electromotive Wireless Power Transfer (eWPT) system via a 3-phase AC full-bridge rectifier.
+
+**Antenna:** LPRS company antenna connected to the Semtech SX1276MB1LAS transceiver on the NUCLEO board.
+
 **Enclosure:** Custom-designed, 3D-printed PLA box with a gasket seal for environmental protection. Includes openings for sensors and antenna.   
 
 ![Placeholder: Image of Assembled Node PCB]  
