@@ -9,7 +9,7 @@ This project details the design, implementation, and testing of a LoRaWAN-based 
 * **LoRaWAN Gateway:** Receives data from nodes via LoRaWAN and forwards it to the local server.
 * **Network & Application Server:** Hosted on a mini-PC (part of the drone port system), responsible for device authentication, data processing, and user interface.
 
-[Placeholder: System Architecture Diagram - showing node, gateway, mini-PC, servers, and data flow]
+[Placeholder: System Architecture Diagram - showing node, gateway, mini-PC, servers, and data flow]  
 
 ## LoRaWAN Node Design
 The node is designed for long-term, unattended operation underground, focusing on low power consumption, environmental resilience, and sensor flexibility.
@@ -22,15 +22,15 @@ The node is designed for long-term, unattended operation underground, focusing o
 * Soil NPK Sensor (12V-24V operation).
   
 ### Power Supply
-* **Battery:** Uses 3 parallel 18650 Li-ion batteries, totaling 7.8 Ah.
-* **Power Management:** Utilizes a TI BQ25570EVM-based board for energy harvesting management (wireless charging input) and provides regulated 3.3 V power rail, 3.7 V to 4.2 V charging rail, and 13.5 V power rail. The 13.5 V power rail is a boost converter designed around the TI TPS61288 controller.
-* **Wireless Charging Input:** Designed to interface with the prototype Electromotive Wireless Power Transfer (eWPT) system via a 3-phase AC full-bridge rectifier.
-* **Antenna:** LPRS company antenna connected to the Semtech SX1276MB1LAS transceiver on the NUCLEO board.
-* **Enclosure:** Custom-designed, 3D-printed PLA box with a gasket seal for environmental protection. Includes openings for sensors and antenna.
+**Battery:** Uses 3 parallel 18650 Li-ion batteries, totaling 7.8 Ah.   
+**Power Management:** Utilizes a TI BQ25570EVM-based board for energy harvesting management (wireless charging input) and provides regulated 3.3 V power rail, 3.7 V to 4.2 V charging rail, and 13.5 V power rail. The 13.5 V power rail is a boost converter designed around the TI TPS61288 controller.   
+**Wireless Charging Input:** Designed to interface with the prototype Electromotive Wireless Power Transfer (eWPT) system via a 3-phase AC full-bridge rectifier.   
+**Antenna:** LPRS company antenna connected to the Semtech SX1276MB1LAS transceiver on the NUCLEO board.   
+**Enclosure:** Custom-designed, 3D-printed PLA box with a gasket seal for environmental protection. Includes openings for sensors and antenna.   
 
-[Placeholder: Image of Assembled Node PCB]
-[Placeholder: Image of Node Power Tree Diagram similar to Figure 2 in LoRaWAN Sensor Network IoT4Ag Integration.docx]
-[Placeholder: Image of 3D Model of Node Enclosure similar to Figure 3 in LoRaWAN Sensor Network IoT4Ag Integration.docx]
+![Placeholder: Image of Assembled Node PCB]  
+![Placeholder: Image of Node Power Tree Diagram similar to Figure 2 in LoRaWAN Sensor Network IoT4Ag Integration.docx]  
+![Placeholder: Image of 3D Model of Node Enclosure similar to Figure 3 in LoRaWAN Sensor Network IoT4Ag Integration.docx]  
 
 ### Operation
 * Collects data from connected sensors (e.g., moisture, NPK).
@@ -54,7 +54,7 @@ The gateway acts as the bridge between the sensor nodes and the network server.
 * Measures signal strength (RSSI) and quality (LSNR).
 * Sends acknowledgement (ACK) packets back to nodes on the 434 MHz channel.
 * Forwards received node data to the mini-PC via UART. Connects to the network server via UDP over Ethernet.
-[Placeholder: Image of Gateway Hardware Setup]
+[Placeholder: Image of Gateway Hardware Setup]  
 
 ## Network & Application Server
 Hosted on a mini-PC, these servers manage the LoRaWAN network and process the collected data.
@@ -75,9 +75,9 @@ Hosted on a mini-PC, these servers manage the LoRaWAN network and process the co
 * Stores data in a MySQL database.
 * Provides a graphical user interface (GUI) dashboard created with Node-Red dashboard nodes for visualizing data (e.g., charts, gauges) and controlling logging.
 
-[Placeholder: Screenshot of Network Server Configuration UI]
-[Placeholder: Screenshot of Node-Red Application Server Flow]
-[Placeholder: Screenshot of Node-Red Dashboard UI]
+![Placeholder: Screenshot of Network Server Configuration UI]  
+![Placeholder: Screenshot of Node-Red Application Server Flow]  
+![Placeholder: Screenshot of Node-Red Dashboard UI]  
 
 # Through-Soil Communication Study
 An experimental study was conducted to assess the LoRa communication range at 433 MHz, specifically focusing on through-soil transmission under varying moisture conditions.
@@ -89,8 +89,8 @@ An experimental study was conducted to assess the LoRa communication range at 43
 * **Equipment:** LoRa Node (STM NUCLEO-WL55JC2), LoRa Gateway (STM NUCLEO-F746ZG + RisingHF), Mini-PC with Network/Application Servers, Power Supplies, Measuring Tape.
 * **Data Logging:** Node-Red application server logged timestamp, frequency, RSSI, LSNR, and user-input distance for each packet.
 
-[Placeholder: Image of Above Ground Experiment Setup similar to Figure 2 in LoRa Node Profile.docx]
-[Placeholder: Image of Subterranean Experiment Setup similar to Figure 3 in LoRa Node Profile.docx]
+![Placeholder: Image of Above Ground Experiment Setup similar to Figure 2 in LoRa Node Profile.docx]  
+![Placeholder: Image of Subterranean Experiment Setup similar to Figure 3 in LoRa Node Profile.docx]  
 
 ## Methodology
 * **Setup:** Configure network, application server, gateway, and node.
@@ -111,10 +111,10 @@ An experimental study was conducted to assess the LoRa communication range at 43
 ## Conclusion
 LoRa is viable for buried sensors, but soil moisture is the dominant factor limiting range. Network planning (gateway density) must account for worst-case (wet) conditions.
 
-[Placeholder: Plot of Trial 1 Metrics similar to Figure 4 in LoRa Node Profile.docx]
-[Placeholder: Plot of Trial 1 Subterranean Metrics similar to Figure 5 in LoRa Node Profile.docx]
-[Placeholder: Plot of Trial 2 Metrics similar to Figure 6 in LoRa Node Profile.docx]
-[Placeholder: Plot Comparing Above Ground vs. Subterranean RSSI similar to Figure 7 in LoRa Node Profile.docx]
+![Placeholder: Plot of Trial 1 Metrics similar to Figure 4 in LoRa Node Profile.docx]  
+![Placeholder: Plot of Trial 1 Subterranean Metrics similar to Figure 5 in LoRa Node Profile.docx]  
+![Placeholder: Plot of Trial 2 Metrics similar to Figure 6 in LoRa Node Profile.docx]  
+![Placeholder: Plot Comparing Above Ground vs. Subterranean RSSI similar to Figure 7 in LoRa Node Profile.docx]  
 
 ## Limitations & Future Work
 **Limitations:** Single location/soil type, qualitative moisture assessment, single burial depth, potential RF interference not monitored, antenna specs slightly off-frequency.
@@ -122,6 +122,6 @@ LoRa is viable for buried sensors, but soil moisture is the dominant factor limi
 **Future Work:** Test diverse soil types/moisture levels, different depths/orientations, quantify variability, long-term studies, compare LoRa parameters (e.g., different SF), investigate mitigation techniques. Consider a relay layer using irrigation pivots or drones.
 
 ## Repository Information
-Source Code: https://github.com/DAN-PISTORINO/LoRaWAN-Drone-Port.git   
+Source Code: [https://github.com/DAN-PISTORINO/LoRaWAN-Drone-Port.git](https://github.com/DAN-PISTORINO/LoRaWAN-Drone-Port.git)   
   
 ## References
